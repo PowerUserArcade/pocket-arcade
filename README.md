@@ -1,6 +1,6 @@
 # Pocket Arcade by PowerUser
 
-[**Play all six games in your browser**](https://pocket-arcade.huedkoala256.chatgpt.site)
+[**Play on GitHub Pages**](https://poweruserarcade.github.io/pocket-arcade/) · [Alternative web player](https://pocket-arcade.huedkoala256.chatgpt.site)
 
 ![Pocket Arcade featuring a train, a postal dragon and an astronaut](cover.png)
 
@@ -8,18 +8,22 @@ Make your first delivery, light a beacon or put a tiny crew to work. Switch game
 
 | Play | First move |
 | --- | --- |
-| [Ember Express](https://pocket-arcade.huedkoala256.chatgpt.site/#ember-express) | Brake to save coal for an upgrade, then release the train. |
-| [Mosslight Inn](https://pocket-arcade.huedkoala256.chatgpt.site/#mosslight-inn) | Decide whether to feed a family of moles. Watch what happens when they return. |
-| [Orbit Orchard](https://pocket-arcade.huedkoala256.chatgpt.site/#orbit-orchard) | Tend a tree, pick your first fruit and plant a grove in space. |
-| [Tidekeeper](https://pocket-arcade.huedkoala256.chatgpt.site/#tidekeeper) | Get the fleet home without running out of lamp oil. |
-| [Honey Circuit](https://pocket-arcade.huedkoala256.chatgpt.site/#honey-circuit) | Balance nectar collection and bottling to fill four orders. |
-| [Dragon Post](https://pocket-arcade.huedkoala256.chatgpt.site/#dragon-post) | Spend your stamps wisely and decide which secrets deserve a fast delivery. |
+| [Ember Express](https://poweruserarcade.github.io/pocket-arcade/#ember-express) | Brake to save coal for an upgrade, then release the train. |
+| [Mosslight Inn](https://poweruserarcade.github.io/pocket-arcade/#mosslight-inn) | Decide whether to feed a family of moles. Watch what happens when they return. |
+| [Orbit Orchard](https://poweruserarcade.github.io/pocket-arcade/#orbit-orchard) | Tend a tree, pick your first fruit and plant a grove in space. |
+| [Tidekeeper](https://poweruserarcade.github.io/pocket-arcade/#tidekeeper) | Get the fleet home without running out of lamp oil. |
+| [Honey Circuit](https://poweruserarcade.github.io/pocket-arcade/#honey-circuit) | Balance nectar collection and bottling to fill four orders. |
+| [Dragon Post](https://poweruserarcade.github.io/pocket-arcade/#dragon-post) | Spend your stamps wisely and decide which secrets deserve a fast delivery. |
 
 ## Web-only distribution
 
-This repository is private. Share the play link above. The browser and Windows downloads have been withdrawn. The public site loads its game code and styles separately and saves progress in the browser. Clearing site data may remove saves.
+Play in a modern web browser. Each site stores progress separately on your device. Use the same site and browser to continue a game. Clearing site data may remove saves.
 
 All six games are free. The optional Donate button opens PayPal. Contributions have no effect on gameplay.
+
+## Source
+
+The page loads the game as a JavaScript module. Read [arcade.js](arcade.js) for game rules, stories, canvas drawing and controls. [arcade.css](arcade.css) contains the responsive styles and embedded fonts. For local development, serve this directory over HTTP. There is no build step.
 
 ## Credits
 
