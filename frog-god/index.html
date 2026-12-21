@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Frog God · Pocket Arcade</title>
+<meta name="theme-color" content="#231b36">
+<meta name="description" content="Eat flies, inspire a tiny ant religion and grow into a cosmic frog. A free idle game in Pocket Arcade.">
+<link rel="stylesheet" href="pond.css">
+<body>
+<header>
+<a href="../" class="arcade"><svg width="18" height="18" viewBox="0 0 10 10" fill="currentColor"><path d="M0 0h4v4H0zM6 0h4v4H6zM0 6h4v4H0zM6 6h4v4H6z"/></svg><span>Pocket </span>Arcade</a>
+<h1>Frog God</h1><a class="support" href="../#support">♥ Donate</a>
+</header>
+<main>
+<section id="world" aria-label="Your pond">
+<canvas width="384" height="216" aria-label="The frog and the creatures of the pond"></canvas>
+<div id="targets"></div>
+<div id="hud" hidden><button id="ledger" aria-label="Open pond history"><span class="crown">♛</span> Faith <b id="faith"></b></button><span id="flock"></span></div>
+<button id="pause" title="Pause and settings" aria-label="Pause and settings"><i></i><i></i></button>
+<div id="bubble" hidden></div>
+<div id="spark" hidden></div>
+</section>
+<section id="dock">
+<div id="info"><div id="goal"></div><div id="hint" role="status"></div></div>
+<div id="actions"></div>
+</section>
+</main>
+<dialog aria-labelledby="title"><section id="paper"></section></dialog>
+<script src="art.js"></script>
+<script src="game.js"></script>
+</body></html>

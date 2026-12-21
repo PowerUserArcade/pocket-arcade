@@ -129,3 +129,4 @@ dialog .plain,.end .plain{width:100%;margin-top:15px}
 .backpack strong{font-size:clamp(34px,3.8vw,52px)}
 .backpack p{font-size:16px;max-width:53ch}
 @media(max-width:680px){.card.backpack{display:flex}.backpack img{aspect-ratio:200/96;height:auto}.backpack .body{padding:15px 17px}.backpack strong{font-size:31px}}
+.frog img{display:block;image-rendering:pixelated;object-fit:cover;aspect-ratio:200/96;width:100%;height:auto}
