@@ -218,6 +218,48 @@ function scene(canvas, id, phase=0) {
  function leaf(x,y,w,h,shade,fill,lit){oval(x,y,w,h,shade);oval(x-1,y-2,w-1,h-1,fill);b(x-2,y-h-1,3,2,lit)}
  function bush(x,y,w,h,pal){for(let i=0;i<55;i++){let a=x+rnd(w),v=y+rnd(h);oval(a,v,3+rnd(6),3+rnd(4),pal[0]);for(let j=0;j<5;j++)b(a+rnd(9)-5,v-rnd(5),2+rnd(4),2,pick(pal))}}
  function letter(x,y){b(x-1,y-1,22,15,ink);b(x,y,20,13,'#ffcf8f');b(x,y,20,10,white);line(x,y+1,x+10,y+8,'#c57b52');line(x+19,y+1,x+10,y+8,'#c57b52');oval(x+10,y+8,3,3,'#9f2642');oval(x+10,y+7,2,2,'#fa484b')}
+ if(id===6){
+  sky('#382369','#ad528a','#ff995c','#ffe9a1');stars(52,44);
+  clouds(6,43,'#db6376','#ffac69');ridge(67,9,'#884273',5);ridge(79,8,'#47285a',11);
+  for(let x=0;x<200;x+=12){let y=65+rnd(16);b(x,y,12,25,'#432143');windowPane(x+2,y+3,6,7)}
+  b(0,88,200,8,ink);b(0,87,200,1,gold);
+  for(let x of [19,176]){b(x,0,6,92,ink);b(x+1,14,1,73,'#9d4a51');b(x-3,78,12,10,ink);line(x,36,x<100?58:138,4,ink,4)}
+  for(let x=0;x<200;x+=24){line(x,0,x+12,12,ink,2);line(x+12,12,x+24,0,ink,2)}
+  b(0,10,200,5,ink);b(0,15,200,1,'#fe8a59');
+  for(let x of [42,158]){b(x,13,1,27,ink);windowPane(x-3,40,7,12);light(x,46,17,'#ffbd42aa')}
+  b(96,0,8,30,ink);oval(100,49,30,30,ink);oval(100,48,28,28,'#b85648');oval(100,47,27,27,gold);
+  oval(100,47,25,25,ink);oval(100,47,23,23,'#ffce72');oval(100,49,21,20,cream);
+  for(let j=0;j<12;j++){let t=j*Math.PI/6;line(99+18*Math.cos(t),46+18*Math.sin(t),99+21*Math.cos(t),46+21*Math.sin(t),ink,2)}
+  line(99,46,109,36,ink,3);line(99,46,85,39,ink,2);line(100,47,103,65,'#d54c36');oval(100,47,3,3,ink);oval(100,47,1,1,gold);star(80,29,white,3)
+ }
+ if(id===7){
+  sky('#285996','#56c4c9','#feeb93');clouds(9,19,'#5186b7','#9bd9e9');ridge(51,16,'#468993',6);ridge(62,11,'#1a6865',10);
+  for(let i=0;i<115;i++){let x=rnd(200),y=rnd(62);line(x,y,x-2,y+5,'#d1ffff88')}
+  b(0,63,200,33,'#71dfe2');
+  for(let j=0;j<70;j++)b(rnd(200),63+rnd(33),rnd(17),1,pick([white,'#48b7c4','#acffff']));
+  for(let x of [7,18,34,168,183,197])pine(x,79,21+rnd(37),'#123e50');
+  ridge(89,6,'#143b48',4);oval(100,84,41,10,'#1b5651');oval(100,81,32,6,'#51ad4a');oval(100,79,24,4,'#c3e967');
+  light(100,56,44,'#e7ff9688');
+  line(98,77,98,53,'#164444',5);line(98,75,98,50,'#a5eb60',2);
+  for(let d of [-1,1]){let h=d===1?40:50;for(let j=0;j<=25;j++){let v=Math.round(9*Math.sin(j*Math.PI/25));let y=h+16-j*.8;b(100+d*j,y-v,2,v*2+3,'#185444');b(100+d*j,y-v,2,v+1,'#beef4f');b(100+d*j,y+1,2,v,'#4ec558')}}
+  for(let j=0;j<14;j++)b(100-j*.49,14+j,j+1,2,white);
+  oval(100,28,7,7,white);oval(100,28,5,5,'#28c9e7');b(97,25,2,4,white);star(134,35,white);star(66,48,white)
+ }
+ if(id===8){
+  sky('#191637','#472871','#e66a82','#ffb252');stars(86,52);oval(148,25,14,14,'#ffaf85');oval(143,21,13,13,'#502d76');
+  for(let x=0;x<204;x+=9){let y=48+rnd(23);b(x,y,9,40,'#231c45');for(let v=y+3;v<80;v+=5)if(rnd(3))b(x+2,v,3,2,gold)}
+  b(0,80,200,16,ink);b(0,80,200,2,'#894261');
+  line(121,35,77,5,ink,3);line(121,35,77,5,white);oval(77,5,2,2,cream);
+  for(let x of [66,122])b(x,80,13,8,ink);
+  b(54,34,92,49,ink);b(57,31,86,53,ink);b(57,35,86,44,'#c14144');b(59,33,82,39,'#ff864f');b(61,34,78,2,cream);
+  b(61,40,78,35,'#742c41');b(64,42,35,31,ink);
+  for(let y=44;y<72;y+=4)b(65,y,33,2,'#c65e49');
+  b(103,43,33,13,gold);b(104,45,31,8,cream);
+  for(let x=106;x<135;x+=3)b(x,45,1,x%2?3:5,ink);
+  b(125,43,2,13,'#e43d39');light(119,48,24,'#ffbe4366');
+  for(let x of [111,129]){oval(x,66,7,7,ink);oval(x,65,5,5,'#f58a45');line(x,65,x+2,61,white,2)}
+  for(let d of [-1,1])for(let r of [9,15,21])for(let y=-r*.65;y<=r*.65;y++)b((d<0?45:153)+d*Math.sqrt(r*r-y*y),46+y,2,2,'#ffb682')
+ }
  if(id===0){
   sky('#e45353','#ff9549','#ffdd76','#f06c49');
   clouds(10,36,'#ffb052','#ffda79');oval(153,34,21,21,'#fff291');light(153,34,38,'#ffef7b99');
@@ -437,27 +479,46 @@ $('.donate').innerHTML=icon('heart')+'Donate';
 audioButton();
 function art(i){return `<div class="art"><canvas data-art="${i}" width="200" height="96" aria-hidden="true"></canvas>${Array.from({length:10},(_,j)=>`<i class="dust" style="left:${(9+j*37)%100}%;top:${25+j*7}%;width:${j%3+1}px;height:${j%3+1}px;animation-delay:-${j*.68}s"></i>`).join('')}</div>`}
 function paint(){document.querySelectorAll('canvas[data-art]').forEach(el=>scene(el,+el.dataset.art))}
-const tag=i=>`<span class="tag">${icon(i%2?'fork':'up')}${i%2?'Choices':'Incremental'}</span>`;
+const library=games.concat([
+ ['Last Departure','Fuse railcars and collect impossible fares.','#ffaf75'],
+ ['Rain Account','Grow a forest that makes its own rain.','#75e7ca'],
+ ['Dead Air Office','Guide stranded callers through a flood.','#ff94b6']
+]);
+const tag=i=>`<span class="tag">${icon(i<6&&i%2?'fork':'up')}${i>=6?'Text · Incremental':i%2?'Choices':'Incremental'}</span>`;
+const textHome='https://poweruserarcade.github.io/';
+const sharedSaves=['poweruserarcade.github.io','localhost','127.0.0.1',''].includes(location.hostname);
+function readTextSaves(){
+ if(!sharedSaves)return;
+ try{
+  for(let i=6;i<library.length;i++){
+   const k='poweruser.text.'+slug(i)+'.v1';
+   cleared[i]=localStorage.getItem(k+'.complete')==='1';
+   const data=JSON.parse(localStorage.getItem(k));
+   session[i]=data?{done:data.ending?1:0}:null;
+  }
+ }catch{persistent=false}
+}
 function gallery(){
+ readTextSaves();
  const pages=['All games','Incremental','Choices'];
  document.title='Pocket Arcade by PowerUser';
- main.innerHTML=`<div class="bar"><div class="tabs" role="group" aria-label="Filter games">${pages.map((x,i)=>`<button data-do="filter" data-i="${i}" aria-pressed="${category===i}">${icon(['grid','up','fork'][i])}${x}</button>`).join('')}</div><div class="counter">${icon('cup')}${cleared.filter(Boolean).length} / 6 cleared</div></div>
- <section class="grid" aria-label="Games">${games.map(([title,desc,color],i)=>{
-  if(category&&category!==1+i%2)return '';
+ main.innerHTML=`<div class="bar"><div class="tabs" role="group" aria-label="Filter games">${pages.map((x,i)=>`<button data-do="filter" data-i="${i}" aria-pressed="${category===i}">${icon(['grid','up','fork'][i])}${x}</button>`).join('')}</div><div class="counter">${icon('cup')}${sharedSaves?cleared.filter(Boolean).length+' / 9 cleared':'9 games'}</div></div>
+ <section class="grid" aria-label="Games">${library.map(([title,desc,color],i)=>{
+  if(category&&category!==(i>=6?1:1+i%2))return '';
   const s=session[i];
-  return `<a class="card" style="--tone:${color}" href="#${slug(i)}">
+  return `<a class="card" style="--tone:${color}" href="${i>=6?textHome+slug(i)+'/':'#'+slug(i)}">
    ${art(i)}${s?`<span class="badge">${cleared[i]?icon('cup'):''}${s.done===1?'Cleared':s.done?'Try again':'Resume'}</span>`:''}
    <div class="body"><div class="cardfoot"><div>${tag(i)}<strong>${title}</strong></div><span class="play">${icon('play')}</span></div><p>${desc}</p></div>
   </a>`
  }).join('')}</section>`;paint();status()
 }
-function slug(id){return games[id][0].toLowerCase().replaceAll(' ','-')}
+function slug(id){return library[id][0].toLowerCase().replaceAll(' ','-')}
 function route(){
  if(box.open)box.close();
  if(active)save();
  active=null;
  const id=games.findIndex((g,i)=>slug(i)===location.hash.slice(1));
- if(id===-1){gallery()}else{
+ if(id===-1){gallery();if(location.hash==='#support')support()}else{
  active=session[id]??=fresh(id);advance(active,Date.now());save();game();beep([392,523])}
  window.scrollTo(0,0)
 }
@@ -526,7 +587,7 @@ function dialog(title,body,extra='',close='Back to game'){
 }
 function support(){
  const url=supportURL;
- dialog('Support Pocket Arcade',url?'All six games are free. Choose a one-time tip of $3, $5 or $10 USD on PayPal. PayPal may ask for a shipping address even though nothing will be shipped.':'Thank you for playing! Donations are not open yet. All six games are free.',
+ dialog('Support Pocket Arcade',url?'All nine games are free. Choose a one-time tip of $3, $5 or $10 USD on PayPal. PayPal may ask for a shipping address even though nothing will be shipped.':'Thank you for playing! Donations are not open yet. All nine games are free.',
  url?`<a class="btn" href="${url}" target="_blank" rel="noopener noreferrer">${icon('heart')} Continue to PayPal</a>`:'',active?'Back to game':'Back to arcade')
 }
 function restart(){
@@ -575,6 +636,11 @@ setInterval(()=>{
  if(now-lastSave>=2000||active.done){lastSave=now;save()}
 },200);
 window.addEventListener('pagehide',save);
+box.addEventListener('close',()=>{
+ if(!box.open&&location.hash==='#support')history.replaceState(null,'',location.pathname+location.search)
+});
+window.addEventListener('pageshow',e=>{if(e.persisted&&!active)gallery()});
+window.addEventListener('storage',e=>{if(!active&&e.key?.startsWith('poweruser.text.')&&e.key.endsWith('.complete'))gallery()});
 window.addEventListener('hashchange',route);
 document.addEventListener('visibilitychange',()=>{if(document.hidden)save()});
 for(let j=0;j<155;j++){let el=document.createElement('i');if(j%10===0)el.className='big';let size=1+j%2;el.style.cssText=`top:${Math.random()*99}%;left:${Math.random()*99}%;width:${size}px;height:${size}px;opacity:${.13+Math.random()*.37}`;$('.stars').append(el)}

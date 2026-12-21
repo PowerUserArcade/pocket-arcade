@@ -14,12 +14,15 @@ Make your first delivery, light a beacon or put a tiny crew to work. Switch game
 | [Tidekeeper](https://poweruserarcade.github.io/pocket-arcade/#tidekeeper) | Get the fleet home without running out of lamp oil. |
 | [Honey Circuit](https://poweruserarcade.github.io/pocket-arcade/#honey-circuit) | Balance nectar collection and bottling to fill four orders. |
 | [Dragon Post](https://poweruserarcade.github.io/pocket-arcade/#dragon-post) | Spend your stamps wisely and decide which secrets deserve a fast delivery. |
+| [Last Departure](https://poweruserarcade.github.io/last-departure/) | Couple a Stowaway with an Inspector. Fuse two copies to unlock a rare ability. |
+| [Rain Account](https://poweruserarcade.github.io/rain-account/) | Collect 100 drops and start a forest that makes its own rain. |
+| [Dead Air Office](https://poweruserarcade.github.io/dead-air-office/) | Tune the receiver and guide the bridge operator to safety. |
 
 ## Web-only distribution
 
 Play in a modern web browser. Each site stores progress separately on your device. Use the same site and browser to continue a game. Clearing site data may remove saves.
 
-All six games are free. The optional Donate button opens PayPal. Contributions have no effect on gameplay.
+All nine games are free. The three text games run on their own GitHub Pages sites. Donate opens [Support Pocket Arcade](https://poweruserarcade.github.io/pocket-arcade/#support), where you can continue to PayPal. Contributions have no effect on gameplay.
 
 ## Source
 
