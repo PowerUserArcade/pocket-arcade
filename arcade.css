@@ -122,3 +122,10 @@ dialog .plain,.end .plain{width:100%;margin-top:15px}
  .game .readings{margin:9px 0}
  .track{height:8px;margin:6px 0 8px}
 }
+.card.backpack{grid-column:1/-1;display:grid;grid-template-columns:34% 1fr;align-items:center;background:linear-gradient(110deg,#31234e,#201c39)}
+.backpack .art{align-self:stretch}
+.backpack img{width:100%;height:100%;object-fit:cover;display:block;image-rendering:pixelated}
+.backpack .body{padding:20px 5%}
+.backpack strong{font-size:clamp(34px,3.8vw,52px)}
+.backpack p{font-size:16px;max-width:53ch}
+@media(max-width:680px){.card.backpack{display:flex}.backpack img{aspect-ratio:200/96;height:auto}.backpack .body{padding:15px 17px}.backpack strong{font-size:31px}}

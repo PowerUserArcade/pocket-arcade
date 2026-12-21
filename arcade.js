@@ -498,12 +498,26 @@ function readTextSaves(){
   }
  }catch{persistent=false}
 }
+function backpackCard(){
+ let progress;
+ try{
+  const s=JSON.parse(localStorage.getItem('magic-backpack-dungeon-v6'));
+  cleared[9]=s?.phase==='won'||localStorage.getItem(key+'clear9')==='1';
+  if(s)progress=cleared[9]?'Cleared':'Resume'
+ }catch{persistent=false}
+ return `<a class="card backpack" href="./magic-backpack-assistant/" style="--tone:#ffcb79">
+ <div class="art"><img src="./magic-backpack-assistant/camp.png" alt="" width="480" height="270"></div>
+ ${progress?'<span class="badge">'+progress+'</span>':''}
+ <div class="body"><div class="cardfoot"><div><span class="tag">${icon('grid')}Dungeon crawler</span><strong>Magic Backpack Assistant</strong></div><span class="play">${icon('play')}</span></div>
+ <p>You pack. Pip explores. Fit enchanted bags together and fuse loot to help Pip survive 12 rooms.</p></div></a>`
+}
 function gallery(){
  readTextSaves();
  const pages=['All games','Incremental','Choices'];
+ const featured=backpackCard();
  document.title='Pocket Arcade by PowerUser';
- main.innerHTML=`<div class="bar"><div class="tabs" role="group" aria-label="Filter games">${pages.map((x,i)=>`<button data-do="filter" data-i="${i}" aria-pressed="${category===i}">${icon(['grid','up','fork'][i])}${x}</button>`).join('')}</div><div class="counter">${icon('cup')}${sharedSaves?cleared.filter(Boolean).length+' / 9 cleared':'9 games'}</div></div>
- <section class="grid" aria-label="Games">${library.map(([title,desc,color],i)=>{
+ main.innerHTML=`<div class="bar"><div class="tabs" role="group" aria-label="Filter games">${pages.map((x,i)=>`<button data-do="filter" data-i="${i}" aria-pressed="${category===i}">${icon(['grid','up','fork'][i])}${x}</button>`).join('')}</div><div class="counter">${icon('cup')}${sharedSaves?cleared.filter(Boolean).length+' / 10 cleared':'10 games'}</div></div>
+ <section class="grid" aria-label="Games">${category?'':featured}${library.map(([title,desc,color],i)=>{
   if(category&&category!==(i>=6?1:1+i%2))return '';
   const s=session[i];
   return `<a class="card" style="--tone:${color}" href="${i>=6?textHome+slug(i)+'/':'#'+slug(i)}">
@@ -587,7 +601,7 @@ function dialog(title,body,extra='',close='Back to game'){
 }
 function support(){
  const url=supportURL;
- dialog('Support Pocket Arcade',url?'All nine games are free. Choose a one-time tip of $3, $5 or $10 USD on PayPal. PayPal may ask for a shipping address even though nothing will be shipped.':'Thank you for playing! Donations are not open yet. All nine games are free.',
+ dialog('Support Pocket Arcade',url?'All ten games are free. Choose a one-time tip of $3, $5 or $10 USD on PayPal. PayPal may ask for a shipping address even though nothing will be shipped.':'Thank you for playing! Donations are not open yet. All ten games are free.',
  url?`<a class="btn" href="${url}" target="_blank" rel="noopener noreferrer">${icon('heart')} Continue to PayPal</a>`:'',active?'Back to game':'Back to arcade')
 }
 function restart(){
