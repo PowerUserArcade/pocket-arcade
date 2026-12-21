@@ -15,9 +15,9 @@ Make your first delivery, light a beacon or put a tiny crew to work. Switch game
 | [Honey Circuit](https://pocket-arcade.huedkoala256.chatgpt.site/#honey-circuit) | Balance nectar collection and bottling to fill four orders. |
 | [Dragon Post](https://pocket-arcade.huedkoala256.chatgpt.site/#dragon-post) | Spend your stamps wisely and decide which secrets deserve a fast delivery. |
 
-## Offline play
+## Web-only distribution
 
-Download the repository ZIP, extract it and open index.html in a modern browser. No installation, dependencies or game account required. Sound is optional. Keep the file at the same location and use the same browser to preserve local progress. Private browsing and clearing site data may remove saves.
+This repository is private. Share the play link above. The browser and Windows downloads have been withdrawn. The public site loads its game code and styles separately and saves progress in the browser. Clearing site data may remove saves.
 
 All six games are free. The optional Donate button opens PayPal. Contributions have no effect on gameplay.
 
